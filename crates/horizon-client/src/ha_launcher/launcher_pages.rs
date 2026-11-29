@@ -1447,9 +1447,9 @@ impl Launcher {
                     if installed {
                         "Ready to play"
                     } else if compact {
-                        "Your Java worlds"
+                        "你的 Java 世界"
                     } else {
-                        "Your Java worlds, on Android"
+                        "你的 Java 世界，装在安卓上"
                     },
                 );
                 ui.text(
@@ -1500,7 +1500,7 @@ impl Launcher {
                         } else if installed {
                             "Play Minecraft 26.3"
                         } else {
-                            "Set up Starling"
+                            "初始化 Starling"
                         },
                         Action::Play,
                         true,
@@ -1511,7 +1511,7 @@ impl Launcher {
                         &mut ui,
                         &mut self.targets,
                         [content_x + play_w + 12.0, btn_y, 134.0, 46.0],
-                        &format!("Profile {} v", self.catalog.config.profile + 1),
+                        &format!("配置 {}", self.catalog.config.profile + 1),
                         Action::Profile,
                         false,
                     );
@@ -2039,7 +2039,7 @@ impl Launcher {
                 x + 22.0,
                 y + 21.0,
                 my3_text(),
-                "Set up Starling",
+                "初始化 Starling",
             );
             ui.text(
                 Face::Regular,
@@ -2224,7 +2224,7 @@ impl Launcher {
             if self.catalog.installed_sub_tab == InstalledSubTab::Library {
                 "Content Library"
             } else {
-                "Profile File Manager"
+                "配置文件夹"
             },
         );
 
@@ -3635,7 +3635,7 @@ impl Launcher {
             c.device.display_label()
         );
         let prof_txt = format!(
-            "Profile {}  •  UI {}  •  {}",
+            "配置 {}  •  界面 {}  •  {}",
             c.profile + 1,
             c.ui_scale_label(),
             c.input_host.label()
@@ -4140,7 +4140,7 @@ impl Launcher {
 
                 let theme_str = format!("{} ›", c.theme.preset.label());
                 let ui_scale_str = format!("{} v", c.ui_scale_label());
-                let profile_str = format!("Profile {} v", c.profile + 1);
+                let profile_str = format!("配置 {}", c.profile + 1);
                 let input_str = format!("{} v", c.input_host.label());
                 let worker_str = if c.worker_limit == 0 {
                     "Auto (Big.LITTLE Safe) v".to_owned()
