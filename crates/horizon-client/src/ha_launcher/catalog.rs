@@ -70,9 +70,9 @@ pub enum RendererMode {
 impl RendererMode {
     pub fn label(self) -> &'static str {
         match self {
-            Self::Vulkan => "Vulkan / GPU batching",
-            Self::OpenGl => "OpenGL ES / experimental",
-            Self::VulkanCompatibility => "Vulkan / compatibility",
+            Self::Vulkan => "Vulkan / GPU 批处理",
+            Self::OpenGl => "OpenGL ES / 实验性",
+            Self::VulkanCompatibility => "Vulkan / 兼容模式",
         }
     }
 }
@@ -179,11 +179,11 @@ impl Orientation {
     ];
     pub fn label(self) -> &'static str {
         match self {
-            Self::Landscape => "Landscape (sensor)",
-            Self::Portrait => "Portrait (sensor)",
-            Self::ReverseLandscape => "Landscape (reversed)",
-            Self::ReversePortrait => "Portrait (reversed)",
-            Self::Auto => "Automatic rotation",
+            Self::Landscape => "横屏（随重力）",
+            Self::Portrait => "竖屏（随重力）",
+            Self::ReverseLandscape => "横屏（反向）",
+            Self::ReversePortrait => "竖屏（反向）",
+            Self::Auto => "自动旋转",
         }
     }
     pub fn android_value(self) -> i32 {
@@ -317,11 +317,11 @@ impl Config {
     }
     pub fn ui_scale_label(&self) -> &'static str {
         match self.ui_scale_percent {
-            85 => "85% (Compact)",
-            100 => "100% (Default DPI)",
-            115 => "115% (Large)",
-            130 => "130% (Extra Large)",
-            _ => "Auto (Phone DPI)",
+            85 => "85%（紧凑）",
+            100 => "100%（默认）",
+            115 => "115%（大）",
+            130 => "130%（特大）",
+            _ => "自动（手机 DPI）",
         }
     }
     /// The rendering mode chosen in the launcher, as the instance's graphics API: OpenGL ES, or
@@ -433,13 +433,13 @@ impl Page {
     ];
     pub fn name(self) -> &'static str {
         match self {
-            Self::Play => "Play",
-            Self::Mods => "Mods",
-            Self::Packs => "Resource Pack",
-            Self::Shaders => "Shaders",
-            Self::Installed => "Installed",
-            Self::Settings => "Settings",
-            Self::Skins => "Skins",
+            Self::Play => "游玩",
+            Self::Mods => "模组",
+            Self::Packs => "资源包",
+            Self::Shaders => "光影",
+            Self::Installed => "已安装",
+            Self::Settings => "设置",
+            Self::Skins => "皮肤",
         }
     }
     pub fn is_catalog(self) -> bool {
@@ -465,14 +465,14 @@ pub enum SettingsCategory {
 impl SettingsCategory {
     pub fn title(self) -> &'static str {
         match self {
-            Self::Overview => "Settings",
-            Self::Video => "Video Settings",
-            Self::Launcher => "Launcher Settings",
-            Self::Theme => "Theme Customization",
-            Self::Controls => "Controls & HUD Layout",
-            Self::Experimental => "Experimental Stuff",
-            Self::Diagnostics => "Diagnostics & Logs",
-            Self::Account => "Account",
+            Self::Overview => "设置",
+            Self::Video => "画面设置",
+            Self::Launcher => "启动器设置",
+            Self::Theme => "主题外观",
+            Self::Controls => "操作与界面布局",
+            Self::Experimental => "实验性功能",
+            Self::Diagnostics => "诊断与日志",
+            Self::Account => "账号",
         }
     }
 }
@@ -619,9 +619,9 @@ impl InstalledFilter {
     pub const ALL: [Self; 4] = [Self::All, Self::Mods, Self::Packs, Self::Shaders];
     pub fn label(self) -> &'static str {
         match self {
-            Self::All => "All",
-            Self::Mods => "Mods",
-            Self::Packs => "Resource Packs",
+            Self::All => "全部",
+            Self::Mods => "模组",
+            Self::Packs => "资源包",
             Self::Shaders => "Shaders",
         }
     }
@@ -647,10 +647,10 @@ pub enum InstalledSort {
 impl InstalledSort {
     pub fn label(self) -> &'static str {
         match self {
-            Self::Name => "Sort: Name",
-            Self::Type => "Sort: Type",
-            Self::Size => "Sort: Size",
-            Self::Status => "Sort: Status",
+            Self::Name => "排序：名称",
+            Self::Type => "排序：类型",
+            Self::Size => "排序：大小",
+            Self::Status => "排序：状态",
         }
     }
     pub fn next(self) -> Self {
