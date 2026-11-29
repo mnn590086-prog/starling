@@ -25,6 +25,10 @@ pub mod fonts {
     pub const GEIST_MEDIUM: &[u8] = include_bytes!("../fonts/Geist-Medium.ttf");
     pub const GEIST_SEMIBOLD: &[u8] = include_bytes!("../fonts/Geist-SemiBold.ttf");
     pub const GEIST_MONO: &[u8] = include_bytes!("../fonts/GeistMono-Regular.ttf");
+    /// 含中日韩字形的界面字体（Noto Sans CJK SC 子集），供中文界面使用。
+    pub const HORIZON_SANS_REGULAR: &[u8] = include_bytes!("../fonts/HorizonSans-Regular.ttf");
+    pub const HORIZON_SANS_MEDIUM: &[u8] = include_bytes!("../fonts/HorizonSans-Medium.ttf");
+    pub const HORIZON_SANS_SEMIBOLD: &[u8] = include_bytes!("../fonts/HorizonSans-SemiBold.ttf");
     pub const PIXEL_MEDIUM: &[u8] = include_bytes!("../fonts/PixelifySans-Medium.ttf");
     pub const PIXEL_SEMIBOLD: &[u8] = include_bytes!("../fonts/PixelifySans-SemiBold.ttf");
     pub const PIXEL_BOLD: &[u8] = include_bytes!("../fonts/PixelifySans-Bold.ttf");

@@ -151,9 +151,9 @@ impl Fonts {
         let f = |b: &'static [u8]| FontRef::try_from_slice(b).expect("given font");
         Some(Self {
             faces: [
-                f(given.regular),
-                f(given.medium),
-                f(given.semibold),
+                f(horizon_theme::fonts::HORIZON_SANS_REGULAR),
+                f(horizon_theme::fonts::HORIZON_SANS_MEDIUM),
+                f(horizon_theme::fonts::HORIZON_SANS_SEMIBOLD),
                 f(given.mono),
             ],
         })
